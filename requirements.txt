@@ -1,0 +1,15 @@
+pandas
+numpy
+scikit-learn
+streamlit
+fastapi
+uvicorn
+pydantic
+joblib
+matplotlib
+seaborn
+jupyter
+nbconvert
+ipykernel
+statsmodels
+imbalanced-learn
